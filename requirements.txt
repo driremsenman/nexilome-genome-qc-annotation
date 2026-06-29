@@ -1,0 +1,5 @@
+numpy
+matplotlib
+# AUGUSTUS is a system dependency (not pip):
+#   apt-get install augustus augustus-data
+#   or:  conda install -c bioconda augustus

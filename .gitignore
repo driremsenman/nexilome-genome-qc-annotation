@@ -1,0 +1,10 @@
+data/
+results/
+work/
+*.h5ad
+*.gff3
+*.npy
+*.gz
+__pycache__/
+*.pyc
+.DS_Store
